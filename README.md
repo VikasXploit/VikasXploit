@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Hey, I'm Vikas (a.k.a. VikasXploit)
 
-<!--
-**VikasXploit/VikasXploit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=36BCF7&width=600&lines=Cybersecurity+Enthusiast;API+Pentester;Open+Source+Learner;Always+Exploring+Exploits" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🔐 Cybersecurity Student & API Pentester  
+- 🕵️ Passionate about Ethical Hacking & Exploitation  
+- 💻 Love to explore open-source security tools  
+- 📚 Currently learning **Cyber Law & Advanced Pentesting**  
+- 🌱 Building my journey as **VikasXploit**  
+
+---
+
+## 🛠️ Skills & Tools
+- **Languages:** Python, Bash, JavaScript  
+- **Pentesting Tools:** Nmap, Burp Suite, Subfinder, Nikto  
+- **Security Domains:** Web Security, API Testing, Vulnerability Research  
+- **Others:** Docker, Git, Linux  
+
+---
+
+## 📈 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=VikasXploit&show_icons=true&theme=radical" alt="stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=VikasXploit&theme=radical" alt="streak" />
+</p>
+
+---
+
+## 🌐 Connect with Me
+<p align="center">
+  <a href="https://github.com/VikasXploit"><img src="https://img.shields.io/badge/GitHub-VikasXploit-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://www.linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-Vikas-blue?style=for-the-badge&logo=linkedin" /></a>
+  <a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" /></a>
+</p>
+
+---
+
+⭐️ *“Exploit Knowledge, Not People.”* – **VikasXploit**
