@@ -7,19 +7,25 @@
 ---
 
 ## 🚀 About Me
-- 🔐 Cybersecurity Student & API Pentester  
-- 🕵️ Passionate about Ethical Hacking & Exploitation  
-- 💻 Love to explore open-source security tools  
-- 📚 Currently learning **Cyber Law & Advanced Pentesting**  
-- 🌱 Building my journey as **VikasXploit**  
+### Hi, I'm Vikas 👋
+
+🔐 Aspiring SOC Analyst | Cybersecurity Enthusiast
+
+- 🛡️ Interested in Security Operations, Threat Detection & Incident Response.
+- 🔍 Learning SIEM, Log Analysis, Network Security & Security Monitoring.
+- 🧰 Tools: Wazuh, Wireshark, Nmap, Burp Suite, Nikto.
+- 🧪 Practicing through hands-on labs and cybersecurity projects.
+- 🎯 Goal: Build practical Blue Team skills and grow as a SOC Analyst.
+
+**Focus Areas:** Blue Team | SOC Operations | SIEM | Threat Detection | Incident Response  
 
 ---
 
 ## 🛠️ Skills & Tools
-- **Languages:** Python, Bash, JavaScript  
-- **Pentesting Tools:** Nmap, Burp Suite, Subfinder, Nikto  
-- **Security Domains:** Web Security, API Testing, Vulnerability Research  
-- **Others:** Docker, Git, Linux  
+- **SOC Tools:** Wazuh, Wireshark, Nmap
+- **Security Tools:** Burp Suite, Nikto, Kali Linux
+- **Security Domains:** SIEM, Log Analysis, Threat Detection, Incident Response
+- **Others:** Linux, Docker, Git, Python, Bash
 
 ---
 
